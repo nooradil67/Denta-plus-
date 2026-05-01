@@ -1,0 +1,8 @@
+{
+  "name": "Denta Plus Oasis",
+  "description": "Premium dental clinic in Islamabad (G13/3). Top-rated (5.0 stars) for Braces, Implants, Root Canals, and Teeth Whitening. Book your appointment today.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
